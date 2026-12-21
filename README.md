@@ -1,4 +1,4 @@
-![Oi, eu sou o Bruno. Avenida Paulista ao pôr do sol.](capa.png)
+![Bruno Henrique Marciano — Ciência da Computação, back-end e cibersegurança. Avenida Paulista ao pôr do sol.](capa-bruno-henrique.png)
 
 Estudo **Ciência da Computação no Mackenzie**, em São Paulo. Quero trabalhar com **back-end** e aprender como as equipes de tecnologia dos bancos mantêm os sistemas em funcionamento e protegem os dados dos clientes.
 
