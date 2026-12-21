@@ -1,4 +1,4 @@
-![Bruno Henrique Marciano — Ciência da Computação, back-end e cibersegurança. Avenida Paulista ao pôr do sol.](capa-bruno-henrique.png)
+![Bruno Henrique Marciano — Python, back-end e cibersegurança. Terminal de código e Avenida Paulista ao pôr do sol.](capa-github-bruno.png)
 
 Estudo **Ciência da Computação no Mackenzie**, em São Paulo. Quero trabalhar com **back-end** e aprender como as equipes de tecnologia dos bancos mantêm os sistemas em funcionamento e protegem os dados dos clientes.
 
